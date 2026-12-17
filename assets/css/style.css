@@ -275,7 +275,7 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translate(2px
 .case-copy .stack { margin-bottom: 28px; }
 
 /* Empty slots shown until a case study is ready */
-.slots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.slots { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
 .case + .slots { padding-top: 48px; border-top: 1px solid var(--border); }
 .slot {
   display: flex; flex-direction: column; gap: 14px;
