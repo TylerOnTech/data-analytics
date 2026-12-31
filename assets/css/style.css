@@ -250,7 +250,7 @@ a.link-arrow:hover::after, a:hover .link-arrow::after { transform: translate(2px
 .case-facts dt { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-3); margin-bottom: 4px; }
 .case-facts dd { margin: 0; font-size: 15px; color: var(--text-2); line-height: 1.55; }
 .case-visual { margin: 0; position: sticky; top: 96px; }
-.case-visual img { border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow); }
+.case-visual img { height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow); }
 .case-visual figcaption { margin-top: 14px; font-size: 13px; color: var(--text-3); text-align: center; }
 @media (max-width: 960px) {
   .case { grid-template-columns: minmax(0, 1fr); gap: 40px; }
