@@ -22,8 +22,7 @@ assets/img/           portrait, favicon, and case-study charts
 2. Copy the `<article class="case">` template out of the comment and fill in the question, data,
    approach, findings, tools, and GitHub link.
 3. Save the chart as an image in `assets/img/` and point the template's `<img>` at it.
-4. Delete one of the "In progress" slot cards. When all three are gone, delete the empty
-   `<div class="slots">` too.
+4. Paste it below the last case study and give it the next number.
 
 Commit and push to `main`. GitHub Pages redeploys within a minute or two. To preview locally,
 open `index.html` in a browser.
