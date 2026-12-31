@@ -259,34 +259,34 @@
       <div class="section-head">
         <p class="eyebrow">Experience</p>
         <h2 id="exp-title">Where my data experience comes from.</h2>
-        <p>Before focusing on analytics, I built software that runs on insurance data. That work was mostly about getting data right.</p>
+        <p>Before focusing on analytics, I built data-heavy software. Much of that work came down to getting the data right.</p>
       </div>
       <div class="experience">
         <article class="exp">
           <div>
-            <p class="exp-label">Insurance industry</p>
-            <h3>Agency management system</h3>
+            <p class="exp-label">Data modeling</p>
+            <h3>Production business database</h3>
           </div>
           <div class="exp-body">
-            <p>Built and maintain the system an independent insurance agency uses every day to manage clients, policies, and renewals.</p>
+            <p>Designed and built the database behind BindHQ, a live client and records management system for small businesses in the insurance field.</p>
             <ul>
-              <li>Designed the PostgreSQL data model for clients and policies, now expanding to vehicles and drivers.</li>
-              <li>Kept policy history as a ledger, so every renewal and change can be traced back.</li>
-              <li>Gained day-to-day knowledge of how agencies use policy and client data.</li>
+              <li>Modeled clients, contracts, and their full history in PostgreSQL.</li>
+              <li>Stored history as a ledger, so every renewal and change can be traced back.</li>
+              <li>Enforced data separation in the database itself, so one customer can never see another's records.</li>
             </ul>
           </div>
         </article>
         <article class="exp">
           <div>
             <p class="exp-label">Data cleaning</p>
-            <h3>Normalizing carrier data</h3>
+            <h3>Combining mismatched sources</h3>
           </div>
           <div class="exp-body">
-            <p>Pulled insurance policy records from sources in three different formats and turned them into one consistent, validated dataset.</p>
+            <p>Built a pipeline that pulls records from three simulated sources, each with its own format, and returns one consistent, validated structure.</p>
             <ul>
-              <li>Standardized dates, currency, names, and coverage limits across every source.</li>
+              <li>Standardized dates, currency, names, and categories across every source.</li>
               <li>Validated each field. Anything unparseable became a flagged null, with the raw value kept.</li>
-              <li>Detected real changes between versions of a record while ignoring formatting noise.</li>
+              <li>Kept good results when one source failed, instead of throwing everything away.</li>
             </ul>
             <a class="link-arrow" href="https://github.com/TylerOnTech/CarrierBridge" target="_blank" rel="noopener">See CarrierBridge on GitHub</a>
           </div>
